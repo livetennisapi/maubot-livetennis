@@ -40,7 +40,7 @@ The plugin uses **free-tier endpoints only** (`/matches?status=live`,
   well within 100/day.
 - A player's **own current ranking is free** (it is on the player object,
   which is what `!tennis player` shows). The rank-ordered rankings *listing*
-  (`/rankings`) is a PRO endpoint and this plugin does not use it.
+  (`/rankings`) is an ULTRA endpoint and this plugin does not use it.
 - Historical results, head-to-head and match statistics are paid tiers and
   are deliberately out of scope here.
 
